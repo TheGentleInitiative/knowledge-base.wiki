@@ -1,7 +1,10 @@
+# Base de connaissances
+
 |Etablissement / Institut|Type de document|Date de publication|Thematique|Contact|Lien|
 |---|---|---|---|---|---|
 |Accenture|Les 6 programmes stratégiques pour promouvoir la diversité|2018|||[lien](https://www.accenture.com/fr-fr/about/corporate-citizenship/inclusion-diversites)|
-|American chamber of commerce|rapport sur L’inclusion en entreprise|2020|||[lien](http://amchamfrance.org/wp-content/uploads/2020/06/Rapport-FR-Final-01-07-2020.pdf)|
+|Adhere RH|RSE : ENJEUX DE LA DIVERSITÉ EN ENTREPRISE||||[lien](http://www.adhere-rh.com/wp-content/uploads/2017/01/livre_blanc_rse_final.pdf)|
+|Amcham - American chamber of commerce|L’inclusion en entreprise : un impératif social et un gage de réussite|2020|||[lien](http://amchamfrance.org/wp-content/uploads/2020/06/Rapport-FR-Final-01-07-2020.pdf)|
 |Ashoka France|Site de l'ONG qui agit en faveur de l'innovation sociale||||[lien](https://www.ashoka.org/fr/pays/france)|
 |Assemblée nationale. Commission des Affaires culturelles et de l'Éducation|Rapport d’information en conclusion des travaux de la mission sur les dix ans de la convention UNESCO de 2005 sur la protection et la promotion de la diversité des expressions culturelles|2015|||[lien](https://www.assemblee-nationale.fr/14/rap-info/i2894.asp)|
 |Association Francaise des managers de la diversite|Video de présentation des résultats 2020 du Baromètre de perception de l’égalité des chances en entreprises|2020|||[lien](https://www.afmd.fr/presentation-des-resultats-2020-du-barometre-de-perception-de-legalite-des-chances-en-entreprises-0)|
@@ -9,13 +12,18 @@
 |Autre cercle|Les roles modèles LGBT en entreprises|2020|||[lien](https://www.autrecercle.org/roles-modeles-edition2020)|
 |BCG|Section du site du Boston Consulting Group|2021|||[lien](https://www.bcg.com/capabilities/diversity-inclusion/overview)|
 |Bnp Paribas|Methodologie de mesure de l’impact (BNP Paribas|2016|||[lien](https://group.bnpparibas/actualite/mesurer-impact-social-bnp-paribas-accompagne-clients) / [lien](https://institut-isbl.fr/wp-content/uploads/sites/3/2016/07/MESIS.indd-fiche_mesis.pdf)|
+|CAIRN|Les attentes professionnelles de salariés issus de territoires urbains français en difficulté : entre inclusion et exclusion professionnelles|2020|||[lien](https://www.cairn.info/revue-questions-de-management-2020-4-page-79.htm?contenu=article)|
+|CAIRN|L’inclusion des salariés LGBT au sein de l’entreprise. Lorsque la « vie privée » entre sur la scène du travail|2019|||[lien](https://www.cairn.info/revue-forum-2019-2-page-61.htm)								
 |CAIRN|Mesurer la diversité et l'impact des actions de lutte contre la discrimination : état des lieux et pistes de réflexion|2009|||[lien](https://www.cairn.info/revue-humanisme-et-entreprise-2009-5-page-29.htm?contenu=article)|
 |CAIRN|Mesurer la diversité en entreprise : pour quoi et comment ?|2010|||[lien](https://www.cairn.info/revue-management-et-avenir-2010-8-page-157.htm)|
+|CAIRN|Point de vue : les nouveaux chantiers du management de la diversité|2017|||[lien](https://www.cairn.info/revue-gestion-2000-2017-5-page-433.htm)|
 |CAP SAAA|Site de l'association sportive, qui vise à valoriser les personnes handicapées comme autant d’acteurs du changement et de modèles de positivité pour contribuer à faire évoluer les comportements sur la différence en général. Lutter contre toutes formes de discrimination||||[lien](https://www.capsaaa.net/) / [lien](http://educapcity.org/) / [lien](https://medium.com/ashoka-france/linnovation-par-le-handicap-la-singularit%C3%A9-offre-un-d%C3%A9fi-%C3%A0-notre-cr%C3%A9ativit%C3%A9-inventer-un-d59b07a83410)|
 |Centre d'analyse strategique|La promotion de la diversité dans les entreprises. Les meilleures expériences en France et à l’étranger|2010|||[lien](http://archives.strategie.gouv.fr/cas/system/files/rapport_diversite_deloitte20101.pdf)|
 |Charte de la Diversité|Synthèse Bilan Diversité 2019|2020|||[lien](https://www.charte-diversite.com/wp-content/uploads/2020/01/SYNTHESE_BILAN_DIVERSITE_2019.pdf)|
 |Charte de la Diversité|Site de l'organisation qui édite un texte d’engagement proposé à la signature de tout employeur, qui souhaite par une démarche volontariste, agir en faveur de la diversité et dépasser ainsi le cadre légal et juridique de la lutte contre les discriminations. Grandes entreprises, PME/TPE, acteurs de l’ESS, établissements publics, collectivités locales … Tous les acteurs économiques sont concernés par la diversité dans toutes ses composantes.||||[lien](https://www.charte-diversite.com/)|
-|Commissaire à la Diversité et à l'Égalité des Chances|Inégalités et discriminations Pour un usage critique et responsable de l’outil statistique|2010|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/104000077.pdf)|
+|Club RH|Ce n’est pas la diversité qui favorise la performance, mais l’inclusion|2021|||[lien](https://www.lagazettedescommunes.com/738736/ce-nest-pas-la-diversite-qui-favorise-la-performance-mais-linclusion/)|
+|CNRS|Les cadres et ingénieurs au regard du genre|2003|||[lien](http://mage.recherche.parisdescartes.fr/wp-content/uploads/sites/17/2019/04/Cahier-n%C2%B0-5-des-Cahiers-du-GDR-Cadres.pdf#page=59)|
+|Commissaire à la Diversité et à l'Égalité des Chances|Inégalités et discriminations: Pour un usage critique et responsable de l’outil statistique|2010|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/104000077.pdf)|
 |Commissaire à la Diversité et à l'Égalité des Chances|Rapport de la Commission Médias et Diversités|2010|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/104000287.pdf)|
 |Commissaire à la Diversité et à l'Égalité des Chances|Programme d'action et recommandations pour la diversité et l'égalité des chances|2009|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/094000202.pdf)|
 |Conseil économique, social et environnemental|L'apport économique des politiques de diversité à la performance de l'entreprise : le cas des jeunes diplômés d'origine étrangère|2014|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/144000587.pdf)|
@@ -25,15 +33,19 @@
 |Defenseur de droits |Baromètre de la perception  des discriminations dans l’emploi: |2020|||[lien](https://www.defenseurdesdroits.fr/fr/communique-de-presse/2020/12/13eme-barometre-de-la-perception-des-discriminations-dans-lemploi-des)|
 |Dell France|la diversité et l’inclusion font partie de notre ADN : elles relèvent de nos actes, mais plus encore de notre identité.|2020|||[lien](https://corporate.delltechnologies.com/fr-fr/social-impact/reporting/diversity-and-inclusion-report.htm)|
 |Deloitte|Étude Diversité et Inclusion|2020|||[lien](https://www2.deloitte.com/fr/fr/pages/talents-et-ressources-humaines/articles/diversite-et-inclusion.html)|
-|EDHEC|Étude Diversité, Inclusion et Leadership|2018|||[lien](https://www.edhec.edu/fr/edhec-open-leadership/diversite-inclusion-leadership)|
+|Deloitte|La promotion de la diversité dans les entreprises. Les meilleures expériences en France et à l’étranger.|2019|||[lien](http://archives.strategie.gouv.fr/cas/system/files/synthese_rapport_diversite.pdf)|
+|EDHEC|Étude Diversité, Inclusion et Leadership|2018|||[lien](https://www.edhec.edu/fr/edhec-open-leadership/diversite-inclusion-leadership)|										
 |Equileap|Rapport d’Equileap 2021 sur l’égaliteé Homme/Femme|2021|||[lien](https://equileap.com/wp-content/uploads/2021/03/Global-Report-2021.pdf)|
-|EY|DEI (Diversity, Equity, Inclusion) transparency report|2021|||[lien](https://assets.ey.com/content/dam/ey-sites/ey-com/en_us/topics/diversity/ey-transparency-report-d-i.pdf)|
+|EY|DEI (Diversity, Equity, Inclusion) transparency report|2021|||[lien](https://assets.ey.com/content/dam/ey-sites/ey-com/en_us/topics/diversity/ey-transparency-report-d-i.pdf)|										
 |France strategie|Le cout economique des discriminations|2016|||[lien](https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/19-09-2016_fs_rapport_cout_economique_des_discriminations_final_web_0.pdf)|
 |France Télévisions|Nos engagements sociéteux|2021|||[lien](https://www.francetelevisions.fr/groupe/nos-engagements/nos-engagements-societaux-169)|
 |Glassdoor|Rapport Diversity & Inclusion Study|2019|||[lien](https://www.glassdoor.com/about-us/app/uploads/sites/2/2019/10/Glassdoor-Diversity-Survey-Supplement-1.pdf)|
+|Google|Rapport annuel diverité 2020|2020|||[lien](https://kstatic.googleusercontent.com/files/25badfc6b6d1b33f3b87372ff7545d79261520d821e6ee9a82c4ab2de42a01216be2156bc5a60ae3337ffe7176d90b8b2b3000891ac6e516a650ecebf0e3f866)|
 |Grand Paris sud|Cartographie acteurs inclusion numérique - Grand Paris Sud||||[lien](https://data.grandparissud.fr/explore/dataset/cartographie-acteurs-inclusion-numerique-grand-paris-sud-authorisation-dapparait/table/)|
+|HAL|L’inclusion professionnelle des salariés issus des territoires urbains français dits en difficulté : un état des lieux|2020|||[lien](https://hal.archives-ouvertes.fr/hal-03084156/document)|							
 |Harvard Business School|Working Paper: How Multicultural Networks Promote Creativity|2011|||[lien](https://www.hbs.edu/ris/Publication%20Files/11-085.pdf)|
 |Hays|Enquête La Diversité en Entreprise|2017|||[lien](https://www.slideshare.net/Hays75/etude-sur-la-diversite-en-entreprise-81703405)|
+|IHEE|COMPETENCES, DIVERSITE & INCLUSION: D'UNE LOGIQUE DE CONTRAINTE A UNE LOGIQUE DE PERFORMANCE ?|2020|||[lien](https://www.ihee.fr/sites/ihee/files/documents/Comit%C3%A9%204%20Competences%20diversite%20et%20inclusion.pdf)|
 |Inspection générale de l'Administration de l'Éducation nationale et de la Recherche|Étude comparative entre le label européen « HRS4R » et les labels nationaux « Égalité professionnelle entre les femmes et les hommes » et « Diversité »|2019|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/194000701.pdf)|
 |Inspection générale de l'Éducation Nationale - Inspection générale de l'Administration de l'Éducation nationale et de la Recherche|Contrôle de l'ouverture sociale et de la diversité dans les classes préparatoires aux grandes écoles|2010|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/124000274.pdf)|
 |Institut Montaigne |Dix ans de politiques de diversité: quel bilan ?|2014|||[lien](https://www.institutmontaigne.org/publications/dix-ans-de-politiques-de-diversite-quel-bilan)|
@@ -42,7 +54,10 @@
 |Institut Montaigne |Diversité et performance : une équation réussie|2010|||[lien](https://www.institutmontaigne.org/blog/2010/12/29/606-diversite-et-performance-une-equation-reussie)|
 |Le grand continent|Une pandémie de la pauvreté|2020|||[lien](https://legrandcontinent.eu/fr/2020/09/05/une-pandemie-de-la-pauvrete/)|
 |Les dialogues de l'inclusion et de la RSE|Site de l'événement|2021|||[lien](https://officiel-inclusion.fr/)|
+|Les echos|Discriminations : 11 graphes pour dresser un état des lieux et agir|2019|||[lien](https://start.lesechos.fr/societe/egalite-diversite/discriminations-11-graphes-pour-dresser-un-etat-des-lieux-et-agir-1175855)|
 |Les vendredis de la colline|Diversité culturelle et tissu associatif en Seine-Saint-Denis|2020|||[lien](https://drive.google.com/file/d/1BEQ2mRfpvW_p10Rnz5ikzFeu5FiK8VkD/view)|
+|L'oréal|Chiffres clés 2019|2019|||[lien](https://www.loreal.com/fr/nos-engagements/pour-toutes-et-tous/promoting-diversity-and-inclusion/key-figures/)|
+|LVMH|Rapport de Responsabilité sociale et environnementale|2020|||[lien](https://r.lvmh-static.com/uploads/2021/04/lvmh_reng20.pdf)|
 |Mamie-Boom|Site de la startup qui vise à réduire l’isolement social des personnes âgées en créant des liens intergénérationnels basés sur la transmission et l’échange avec des étudiants||||[lien](https://mamie-boom.com/)|
 |McKinsey|Rapport sur D&I||||[lien](https://www.mckinsey.com/featured-insights/diversity-and-inclusion)|
 |Microsoft |Le rapport sur la diversité et l’inclusion de Microsoft|2019|||[lien](https://news.microsoft.com/fr-ca/2019/11/15/le-rapport-sur-la-diversite-et-linclusion-de-microsoft-souligne-les-progres-accomplis-et-trace-la-voie-pour-lavenir/)|
@@ -52,16 +67,39 @@
 |Ministère de la Fonction publique et de la Réforme de l'Etat|RAPPORT SUR LA DIVERSITE DANS LA FONCTION PUBLIQUE |2004|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/044000632.pdf)|
 |Ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation|Rapport du Comité stratégique « Diversité sociale et territoriale dans l’enseignement supérieur »|2020|||[lien](https://www.vie-publique.fr/sites/default/files/rapport/pdf/277772.pdf)|
 |Ministere de l'Enseignement supérieur, de la Recherche et de l'Innovation|rapport « Diversité sociale et territoriale dans l'enseignement supérieur »|2020|||[lien](https://cache.media.enseignementsup-recherche.gouv.fr/file/Mediatheque/98/3/rapport_comite_strategique_diversite_sociale_territoriale_enseignement_1360983.pdf)|
+|Novelethic|A la recherche de la Diversité CAC 40|2005|||[lien](https://www.novethic.fr/fileadmin/user_upload/tx_ausynovethicetudes/pdf_complets/diversite_CAC40_2005.pdf)|
 |Observatoire de la competence metier|La diversité en entreprise : des progrès encore modestes|2021|||[lien](https://www.observatoire-ocm.com/rh/diversite-entreprise/)|
 |Observatoire Skema de la féminisation des entreprises|Diversité & Inclusion au sein CAC40 La mixité femmes-hommes est-elle associée à la responsabilité sociétale des entreprises et à leur performances économiques et boursières? |2021|||[lien](https://www.skema-bs.fr/Documents/faculte-recherche/ObservatoireSkemadelaf%c3%a9minisationdes%20entreprises2021.pdf)|
 |OCDE |Rapport PISA|2018|||[lien](https://www.oecd.org/pisa/publications/pisa-2018-results.htm)|
+|Polytechnique|Rapport d'activité|2019|||[lien](https://gargantua.polytechnique.fr/siatel-web/linkto/mICYYYSb4jYK)|
+|Positive Planet|Rapport d'activité|2019|||[lien](https://www.positiveplanetfrance.org/publications/rapport-dactivite-2019)|												
 |Radio France |Rapport Diversité et Egalité         |2019|||[lien](https://www.radiofrance.com/diversite-et-egalite)|
 |Rhinocc|Cartographie pour Comprendre la Stratégie Nationale pour l’inclusion numérique en France||||[lien](https://rhinocc.fr/comprendre-la-strategie-nationale-pour-linclusion-numerique-en-france/)|
 |Sage|Diversité et Inclusion chez Sage|2020|||[lien](https://www.sage.com/fr-fr/societe/a-propos-sage/diversite-et-integration/)|
 |Signes de sens|Site de l'association, qui a pour mission de rendre la société plus accessible aux personnes en situation de handicap sensoriel, psychique, cognitif ou mental (sourds, aveugles, autistes, déficients intellectuels, DYS...)||||[lien](https://www.signesdesens.org/) / [lien](https://medium.com/ashoka-france/linnovation-par-le-handicap-la-singularit%C3%A9-offre-un-d%C3%A9fi-%C3%A0-notre-cr%C3%A9ativit%C3%A9-inventer-un-d59b07a83410)|
 |Société Générale |Diversité et Inclusion|2019|||[lien](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjblYPxlP7vAhWIyoUKHRBhAjUQFjAGegQICBAD&url=https%3A%2F%2Fwww.societegenerale.com%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2FEmployeur_responsable%2Frapport-diversite-et-inclusion-2019.pdf&usg=AOvVaw3Iek9zSOaf9j65RDcNAsyo)|
-|Sodexo|Rapport diversité et inclusion|2018|||[lien](https://www.sodexo.com/files/live/sites/com-wwd/files/02%20PDF/Case%20Studies/DI-GlobalAnnualReport-FR.pdf)|
+|Sodexo|Rapport diversité et inclusion|2018|||[lien](https://www.sodexo.com/files/live/sites/com-wwd/files/02%20PDF/Case%20Studies/DI-GlobalAnnualReport-FR.pdf)|											
 |Statista |Le leadership au féminin dans le monde|2019|||[lien](https://fr.statista.com/infographie/15004/parite-leadership-femmes-dans-le-monde/)|
 |Statista |Les entreprises les plus inclusives d'Europe|2020|||[lien](https://fr.statista.com/infographie/23617/entreprises-les-plus-inclusives-leaders-de-la-diversite/)|
 |Statista |Les Européens craignent-ils la diversité ?|2016|||[lien](https://fr.statista.com/infographie/5279/les-europeens-craignent-ils-la-diversite/)|
 |Statista |Proportion de dirigeants d'entreprise ayant une politique de ressources humaines (RH) favorisant la diversité et l'insertion professionnelle en France en 2018|2019|||[lien](https://fr.statista.com/statistiques/1052275/responsabilite-sociale-environnementale-entreprise-politique-rh-inclusive-france/)|
+|The conversation|Les quatre leviers pour rendre l’entreprise plus inclusive|2020|||[lien](https://theconversation.com/les-quatre-leviers-pour-rendre-lentreprise-plus-inclusive-139980)|
+|Webhelp|Priorités RH – Diversité et inclusion, de puissants leviers pour booster les performances des entreprises||||[lien](https://webhelp.com/fr/news/priorites-rh-diversite-inclusion-leviers-performances/)|
+|Drafted|Open data diversity|2020|||[lien](https://www.diversityreports.org/)|
+|Ongig|10 meilleurs rapports diversité|2020|||[lien](https://blog.ongig.com/diversity-and-inclusion/diversity-report/)|
+|The Financial Services Skills Commission|Diversity Data - The challenges of data collection and developing a culture of self-reporting|2020|||[lien](https://diversityproject.com/2020-11-03/diversity-data-challenges-data-collection-and-developing-culture-self-reporting)|
+|GTMHUB|How Diversity and Inclusion Leaders Can Drive Measurable Results|2020|||[lien](https://hello.gtmhub.com/how-diversity-and-inclusion-leaders-can-drive-measurable-results/?utm_term=diversity&utm_campaign=lead-d-and-i-leaders-search&utm_source=google&utm_medium=cpc&hsa_acc=1660248024&hsa_cam=12690305424&hsa_kw=diversity&hsa_ver=3&hsa_mt=p&hsa_grp=115645465650&hsa_ad=512839903676&hsa_tgt=kwd-31535353&hsa_net=adwords&hsa_src=g&gclid=Cj0KCQjw-LOEBhDCARIsABrC0TnTA55TzUeWfpdH9ZZLLgdNtgWrTYpbtjAgnDVkTjF8SvEKacWyB4caAoCTEALw_wcB)|
+|Medium|Medium: The Diversity Report|2018|||[lien](https://blog.medium.com/medium-the-diversity-report-503dd91c2edd)|
+|Medium|How to Lose a Chief Diversity Officer in 6 Months|2019|||[lien](https://medium.com/swlh/the-business-case-for-diversity-is-a-sinking-ship-d7a42d61f884)|
+|Builtin|80+ Diversity in the Workplace Statistics You Should Know|2020|||[lien](https://builtin.com/diversity-inclusion/diversity-in-the-workplace-statistics)|
+|Mckinsey|Diversity wins: How inclusion matters|2020|||[lien](https://www.mckinsey.com/featured-insights/diversity-and-inclusion/diversity-wins-how-inclusion-matters)|
+|UK research & Innovation|Diversity data collection|2020|||[lien](https://www.ukri.org/our-work/supporting-healthy-research-and-innovation-culture/equality-diversity-and-inclusion/diversity-data/)|
+|KPMG|Ensemble pour un milieu inclusif|2019|||[lien](https://assets.kpmg/content/dam/kpmg/ca/pdf/2019/10/inclusion-and-diversity-report-digital-web-french.pdf)|
+|Ministère du travail, de l'emploi et de l'insertion|Index de l’égalité professionnelle : calcul et questions/réponses|2021|||[lien](https://travail-emploi.gouv.fr/droit-du-travail/egalite-professionnelle-discrimination-et-harcelement/indexegapro)|
+|Donzel&compagnie / Programme EVE|Le rapport EVE et Donzel: Égalité professionnelle et leadership au féminin|2015|||[lien](https://www.eveprogramme.com/wp-content/uploads/2016/09/50Chiffres_VERSION_290515.pdf)|
+|Better Allies|Everyday actions to create inclusive, engaging workplaces|2021|||[lien](https://betterallies.com/)|
+|LeadDev|Diversity & inclusion|2021|||[lien](https://leaddev.com/category/diversity-inclusion)|
+|Mckinsey|Report: The case for inclusive growth|2021|||[lien](https://www.mckinsey.com/industries/public-and-social-sector/our-insights/the-case-for-inclusive-growth)|
+|Alstom|Guide pour un lieu de travail inclusif pour les personnes en situation de handicap|2020|||[lien](https://www.alstom.com/sites/alstom.com/files/2020/12/14/Global%20All%20Abilities%20Toolkit_FINAL_VF.pdf)|
+|Alstom|CHARTE DE LA DIVERSITÉ ET DE L’INCLUSION|2019|||[lien](https://www.alstom.com/sites/alstom.com/files/2020/07/10/Alstom%20Diversity%20and%20Inclusion%20Charter_French%20Nov%2019.pdf)|
+|Alstom|Diversity and Equal Opportunity Index 2019 2020|2020|||[lien](https://www.alstom.com/sites/alstom.com/files/2020/06/08/Alstom%20Diversity%20and%20Equal%20Opportunity%20Index%202019%202020.pdf)|
